@@ -648,6 +648,72 @@
   .hg-d > .hi:first-child { border-top: 0; }
   .hi.nm { opacity: .45; }
   .ch.cDup { background: transparent; border-style: dashed; }
+
+  /* Expanded seed view */
+  .head-btn.icon { padding: 8px; } .head-btn.icon svg { display: block; }
+  .xm { position: fixed; inset: 0; z-index: 960; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(0,0,0,.62); opacity: 0; transition: opacity .22s ease-out; }
+  .xm.in { opacity: 1; }
+  .xm-box { display: flex; flex-direction: column; width: min(1100px, 100%); max-height: 100%; background: var(--paper); border: var(--b) solid var(--line); box-shadow: var(--sh-l); transform: translateY(20px) scale(.98); transition: transform .24s ease-out; }
+  .xm.in .xm-box { transform: none; }
+  .xm-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--yellow); color: #000; border-bottom: var(--b) solid var(--line); }
+  .xm-head h2 { margin: 0 auto 0 0; font-size: 26px; line-height: 1; font-weight: 900; letter-spacing: -.04em; }
+  .xm-head span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+  .xm-head .head-btn { background: #fff; color: #000; box-shadow: 3px 3px 0 #000; }
+  .xm-body { flex: 1; min-height: 0; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 18px; background-image: var(--grid); background-size: 24px 24px; }
+  .xc { flex: none; border: var(--b) solid var(--line); background: var(--card); box-shadow: var(--sh-s); }
+  .xc.lab-A { --tint: var(--red); } .xc.lab-S { --tint: var(--yellow); } .xc.lab-D { --tint: var(--violet); }
+  .xc[class*="lab-"] .xc-h { background: var(--tint); background: color-mix(in srgb, var(--tint) 40%, #fff); color: #000; }
+  .xc[class*="lab-"] .xc-n { background: var(--tint); }
+  .xc[class*="lab-"] .xc-a button { background: #fff; color: #000; }
+  .xc-h { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; border-bottom: var(--b) solid var(--line); }
+  .xc-n { align-self: stretch; display: flex; align-items: center; padding: 8px 16px; background: var(--yellow); color: #000; border-right: var(--b) solid var(--line); font-size: 24px; font-weight: 900; letter-spacing: -.04em; text-decoration: none; }
+  a.xc-n:hover { background: var(--red); }
+  .xc-m { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .xc-m .lab-badge { margin-left: 0; }
+  .xc-a { display: flex; flex-wrap: wrap; gap: 10px; padding: 8px 12px 8px 0; }
+  .xc-a button { padding: 7px 10px; font-size: 11px; border-width: 3px; box-shadow: 3px 3px 0 var(--line); } .xc-a button:active { box-shadow: none; }
+  .xc-b { display: grid; grid-template-columns: 1fr 1fr; }
+  .xs { display: flex; flex-direction: column; gap: 12px; padding: 16px; min-width: 0; }
+  .xs + .xs { border-left: var(--b) solid var(--line); background: var(--paper); }
+  .xs-tag { font-size: 10px; font-weight: 900; letter-spacing: .2em; text-transform: uppercase; }
+  .xs-main { width: 100%; height: 300px; padding: 0; overflow: hidden; cursor: zoom-in; border-width: 3px; box-shadow: 3px 3px 0 var(--line); background: var(--card); }
+  .xs-main img { width: 100%; height: 100%; object-fit: contain; }
+  div.xs-main { cursor: default; display: flex; align-items: center; justify-content: center; border-style: dashed; box-shadow: none; font-size: 12px; opacity: .6; }
+  .xs-th { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .xs-th button { width: 56px; height: 56px; padding: 0; overflow: hidden; cursor: zoom-in; border-width: 3px; box-shadow: 2px 2px 0 var(--line); }
+  .xs-th img { width: 100%; height: 100%; object-fit: cover; }
+  .xs-th span { font-size: 12px; }
+  .broken::after { content: "Image unavailable"; padding: 6px; font-size: 11px; text-align: center; }
+  .xs-th .broken::after { content: "\2715"; padding: 0; }
+  .xs-title { font-size: 17px; font-weight: 900; line-height: 1.25; overflow-wrap: anywhere; }
+  .xs-d { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: 12px; }
+  .xs-d dt { font-weight: 900; text-transform: capitalize; opacity: .7; } .xs-d dd { margin: 0; overflow-wrap: anywhere; }
+  .xs-sku { align-self: flex-start; max-width: 100%; padding: 6px 10px; border: 3px solid var(--line); background: var(--card); box-shadow: 3px 3px 0 var(--line); font: 700 12px/1.35 var(--mono); overflow-wrap: anywhere; }
+  .xs-p { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; border: 3px solid var(--line); background: var(--line); }
+  .xs-p > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 6px 8px; background: var(--card); }
+  .xs-p b { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; opacity: .65; }
+  .xs-p span { font-size: 11px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+  @media (max-width: 420px) { .xs-p { grid-template-columns: 1fr; } }
+  .xm.no-props .xs-p { display: none; }
+  .xm-sw { position: relative; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
+  .xm-sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .xm-sw-t { font-size: 11px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+  .xm-sw-track { position: relative; flex: none; width: 48px; height: 26px; border: 3px solid #000; background: #fff; box-shadow: 3px 3px 0 #000; transition: background-color .25s ease; }
+  .xm-sw-track i { position: absolute; top: 3px; left: 3px; width: 14px; height: 14px; background: #000; transition: transform .26s cubic-bezier(.4, 0, .2, 1), width .15s ease; }
+  .xm-sw input:checked ~ .xm-sw-track { background: var(--red); }
+  .xm-sw input:checked ~ .xm-sw-track i { transform: translateX(22px); }
+  .xm-sw:active .xm-sw-track i { width: 20px; }
+  .xm-sw:active input:checked ~ .xm-sw-track i { transform: translateX(16px); }
+  .xm-sw input:focus-visible ~ .xm-sw-track { outline: 3px solid #000; outline-offset: 3px; }
+  .xm-head { flex-wrap: wrap; }
+  .xg { display: flex; flex: none; flex-direction: column; gap: 12px; }
+  .xg-t { align-self: flex-start; padding: 3px 2px; gap: 7px; border: 0; border-bottom: 3px dashed var(--line); background: transparent; box-shadow: none; font-size: 11px; }
+  .xg-t:hover { background: var(--yellow); color: #000; } .xg-t:active { transform: none; }
+  .xg-t .dd { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid currentColor; transition: transform var(--snap); }
+  .xg-t[aria-expanded="true"] .dd { transform: rotate(180deg); }
+  .xg-d { display: flex; flex-direction: column; gap: 18px; margin-left: 14px; padding-left: 14px; border-left: 3px dashed var(--line); }
+  .xs-none p { margin: 0; font-size: 13px; opacity: .7; }
+  @media (max-width: 700px) { .xm { padding: 0; } .xm-box { height: 100%; } .xc-b { grid-template-columns: 1fr; } .xs + .xs { border-left: 0; border-top: var(--b) solid var(--line); } .xs-main { height: 240px; } }
 </style>
 </head>
 <body>
@@ -696,6 +762,7 @@
         <div class="panel-title"><span class="idx">02</span>Seed Results</div>
         <div class="panel-status"><span id="status">Idle</span> <span class="caret">&#9612;</span></div>
         <div class="head-right">
+          <button class="head-btn icon" id="expandBtn" type="button" aria-label="Expand seeds in detail" title="Expand" aria-haspopup="dialog" disabled><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></button>
           <button class="head-btn" id="histBtn" type="button" aria-controls="hist"><span class="label">History</span></button>
           <button class="head-btn" id="saveHistBtn" type="button" disabled><span class="label">Save</span></button>
           <button class="head-btn" id="copyAllBtn" disabled><span class="label">Copy</span></button>
@@ -880,6 +947,7 @@
           <button type="button" class="primary" id="tStart"><span id="tStartLbl">Start</span><span aria-hidden="true" id="tStartIcon">&#9654;</span></button>
           <button type="button" class="primary" id="tStopAlarm" hidden>Stop Alarm &#9632;</button>
           <button type="button" id="tReset">Reset</button>
+          <button type="button" id="tPip" aria-pressed="false" title="Float the countdown in a small window that stays on top of other apps"><span id="tPipL">Pop out</span> <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true" style="vertical-align:-2px"><rect x="3" y="4" width="18" height="16"/><rect x="12" y="12" width="7" height="5" fill="currentColor"/></svg></button>
         </div>
         <div class="sr" id="tLive" aria-live="assertive"></div>
       </div>
@@ -901,6 +969,12 @@
 
 <button type="button" class="fab" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 
+<div class="xm" id="xm" role="dialog" aria-modal="true" aria-labelledby="xmTitle" hidden>
+  <div class="xm-box">
+    <div class="xm-head"><h2 id="xmTitle">Seeds in detail</h2><span id="xmCount"></span><label class="xm-sw"><input type="checkbox" role="switch" id="xmProps" checked><span class="xm-sw-t">Attributes</span><span class="xm-sw-track" aria-hidden="true"><i></i></span></label><button type="button" class="head-btn" id="xmClose" aria-label="Close"><span class="label">Close &#10005;</span></button></div>
+    <div class="xm-body" id="xmBody"></div>
+  </div>
+</div>
 <dialog class="lab-dlg" id="labDlg" aria-labelledby="labTitle">
   <div class="ld-head"><span class="ld-n" id="labNum">01</span><div class="ld-t"><small>Label this item</small><b id="labTitle"></b></div><button type="button" class="ld-x" id="labX" aria-label="Close">&times;</button></div>
   <div class="ld-body"><div class="ld-main" id="labMain"></div><div class="ld-sub" id="labSub" hidden></div></div>
@@ -1037,7 +1111,7 @@
   const fileInput = $('fileInput'), dropZone = $('dropZone'), notice = $('notice');
   const productCount = $('productCount'), seedCount = $('seedCount'), seedRate = $('seedRate'), rateBar = $('rateBar');
   const emptyState = $('emptyState'), seedList = $('seedList'), status = $('status');
-  const resultsPanel = document.querySelector('.results');
+  const resultsPanel = document.querySelector('.results'), expandBtn = $('expandBtn');
 
   let seeds = [], busy = false, lastStatus = 'Idle', fieldSeq = 0, curTotal = 0, curMulti = false;
   const pad = n => String(n).padStart(2, '0');
@@ -1189,6 +1263,21 @@
   }
 
   const NO_TITLE = '(No product title found)';
+  // goodsProps key/value pairs of a goods object, for the detail view
+  const props = o => (o && Array.isArray(o.goodsProps) ? o.goodsProps : []).filter(p => p && p.key != null && String(p.key).trim())
+    .map(p => { const v = String(p.value ?? '').trim() || '\u2014'; return [String(p.key).trim(), v.length > 300 ? v.slice(0, 300) + '\u2026' : v]; });
+  // The compared product is the next goodsTitle that follows the seed's own goodsTitle (document order, within the same item)
+  function findCmp(dto) {
+    const seen = [];
+    const walk = (n, d) => {
+      if (d > 8 || !n || typeof n !== 'object') return;
+      if (!Array.isArray(n) && typeof n.goodsTitle === 'string') seen.push(n);
+      for (const v of Object.values(n)) walk(v, d + 1);
+    };
+    walk(dto, 0);
+    const at = seen.indexOf(dto?.goodsInfo), same = dto?.sameGoodsInfo, c = same && typeof same.goodsTitle === 'string' ? same : at >= 0 ? seen[at + 1] : null;
+    return c ? { productTitle: c.goodsTitle, images: collectImages(c), props: props(c), sku: c.skuTitle ?? '', platform: c.platform ?? '', bad: new Set() } : null;
+  }
   function extract(data) {
     const items = data?.result?.dataList;
     if (!Array.isArray(items)) throw new Error('Could not find result.dataList in this JSON. Make sure you pasted the outer-list response.');
@@ -1203,7 +1292,7 @@
         jobType: item?.jobType ?? dto?.jobType ?? null,      // not in the usual response; used if a future one has them
         jobCType: item?.jobCType ?? dto?.jobCType ?? null,
         productTitle: dto?.goodsInfo?.goodsTitle ?? NO_TITLE,
-        images
+        images, props: props(dto?.goodsInfo), sku: dto?.goodsInfo?.skuTitle ?? '', platform: dto?.goodsInfo?.platform ?? '', cmp: findCmp(dto)
       };
     });
     return { total: items.length, found };
@@ -1261,7 +1350,7 @@
     status.textContent = lastStatus;
     resultsPanel.classList.remove('scanning'); void resultsPanel.offsetWidth; resultsPanel.classList.add('scanning');
     rateBar.style.width = Math.min(rate, 100) + '%';
-    copyAllBtn.disabled = saveHistBtn.disabled = found.length === 0;
+    copyAllBtn.disabled = saveHistBtn.disabled = expandBtn.disabled = found.length === 0;
 
     if (!found.length) {
       setEmpty('none');
@@ -1473,7 +1562,7 @@
     productCount.textContent = '\u2014'; seedCount.textContent = '\u2014'; seedRate.textContent = '\u2014';
     rateBar.style.width = '0';
     lastStatus = 'Idle'; status.textContent = lastStatus;
-    copyAllBtn.disabled = saveHistBtn.disabled = true;
+    copyAllBtn.disabled = saveHistBtn.disabled = expandBtn.disabled = true;
     try { localStorage.removeItem(SK); } catch (e) {}
     seedList.hidden = true; seedList.innerHTML = '';
     refreshLinks();
@@ -1566,14 +1655,17 @@
     try {
       localStorage.setItem(SK, JSON.stringify({ total: curTotal, multi: curMulti, seeds: seeds.map(s => ({
         dataId: s.dataId, jobId: s.jobId, batchId: s.batchId, jobType: s.jobType, jobCType: s.jobCType, productTitle: s.productTitle,
-        images: (s.images || []).filter(u => !/^data:/.test(u)), src: s.src, isDup: !!s.isDup, k: s.k, dupN: s.dupN || 0, lab: s.lab || '', disp: !!s.disp, fh: s.fh || null })) }));
+        images: (s.images || []).filter(u => !/^data:/.test(u)), src: s.src, isDup: !!s.isDup, k: s.k, dupN: s.dupN || 0, lab: s.lab || '', disp: !!s.disp, fh: s.fh || null, props: s.props || [], sku: s.sku || '', platform: s.platform || '',
+        cmp: s.cmp === undefined ? undefined : s.cmp ? { productTitle: s.cmp.productTitle, images: s.cmp.images.filter(u => !/^data:/.test(u)), props: s.cmp.props, sku: s.cmp.sku, platform: s.cmp.platform } : null })) }));
     } catch (e) {}
   }
   queueMicrotask(() => {
     try {
       const d = JSON.parse(localStorage.getItem(SK));
       if (!d || !Array.isArray(d.seeds) || !d.seeds.length) return;
-      const list = d.seeds.map(s => ({ ...s, images: [...new Set((Array.isArray(s.images) ? s.images : []).map(fixImg))], bad: new Set() }));
+      const list = d.seeds.map(s => ({ ...s, images: [...new Set((Array.isArray(s.images) ? s.images : []).map(fixImg))], bad: new Set(),
+        props: Array.isArray(s.props) ? s.props : [],
+        cmp: s.cmp && Array.isArray(s.cmp.images) ? { ...s.cmp, images: [...new Set(s.cmp.images.map(fixImg))], props: s.cmp.props || [], bad: new Set() } : s.cmp === undefined ? undefined : null }));
       render(+d.total || list.length, list, !!d.multi);
       showNotice(`Restored your last scan \u2014 ${plural(list.filter(s => !s.isDup).length, 'item')}.`, 'success');
     } catch (e) {}
@@ -1840,12 +1932,12 @@
   }
   function step(d) { if (vw.list.length > 1) { vw.idx = (vw.idx + d + vw.list.length) % vw.list.length; showImage(); } }
 
-  function openViewer(seed, trigger) {
+  function openViewer(seed, trigger, at) {
     if (!seed) return;
     vw.seed = seed; vw.trigger = trigger;
     vw.list = seed.images.filter(u => !seed.bad.has(u));
     if (!vw.list.length) return;
-    vw.idx = 0;
+    vw.idx = Math.max(0, vw.list.indexOf(seed.images[at || 0]));
     lbTitle.textContent = seed.productTitle;
     lb.hidden = false;
     showImage();
@@ -1905,6 +1997,90 @@
     else if (e.key === 'Tab') {   // keep focus inside the viewer
       const f = [...lb.querySelectorAll('button:not(:disabled)')];
       const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // ---------- expanded seed view ----------
+  const xm = $('xm'), xmBody = $('xmBody');
+  let xmT = 0;
+  const label = k => k.replace(/([a-z])([A-Z])/g, '$1 $2');
+  const imgBtn = (u, i, side, at, cls) => `<button type="button" class="${cls}" data-i="${i}" data-side="${side}" data-at="${at}" aria-label="View image ${at + 1}"><img src="${escapeHtml(u)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></button>`;
+  function xmSide(tag, o, i, side, extra) {
+    const im = o.images;
+    return `<div class="xs"><div class="xs-tag">${escapeHtml(tag)}</div>
+      ${im.length ? imgBtn(im[0], i, side, 0, 'xs-main') : '<div class="xs-main">No img</div>'}
+      ${im.length > 1 ? `<div class="xs-th">${im.slice(1, 9).map((u, k) => imgBtn(u, i, side, k + 1, '')).join('')}${im.length > 9 ? `<span>+${im.length - 9}</span>` : ''}</div>` : ''}
+      <div class="xs-title">${escapeHtml(o.productTitle)}</div>${o.sku ? `<div class="xs-sku">${escapeHtml(o.sku)}</div>` : ''}
+      ${o.props && o.props.length ? `<div class="xs-p">${o.props.map(([k, v]) => `<div><b>${escapeHtml(k)}</b><span>${escapeHtml(v)}</span></div>`).join('')}${o.props.length % 2 ? '<div></div>' : ''}</div>` : ''}</div>`;
+  }
+  function xmCard(s, i, n) {
+    const l = linkFor(s);
+    return `<article class="xc${s.isDup ? ' dup' : ''}${s.lab ? ' lab-' + s.lab[0] : ''}" data-i="${i}" data-n="${pad(n)}">
+      <header class="xc-h">
+        ${l ? `<a class="xc-n" href="${escapeHtml(l.href)}" target="_blank" rel="noopener noreferrer" title="Open this item on the platform">${s.isDup ? '&#8627;' : pad(n)}</a>` : `<span class="xc-n">${s.isDup ? '&#8627;' : pad(n)}</span>`}
+        <div class="xc-m"><span class="seed-tag">${s.isDup ? 'Duplicate of ' + pad(n) : 'Seed item'}${curMulti ? ' \u00b7 Input ' + pad(s.src) : ''}</span><span class="lab-badges">${seedBadges(s)}</span>${s.dupN ? `<span class="lab-badge b-H">+${plural(s.dupN, 'duplicate')}</span>` : ''}</div>
+        <div class="xc-a"><button type="button" data-xl="${i}"><span class="label">Label</span></button><button type="button" data-xt="${i}"><span class="label">Copy Title</span></button><button type="button" data-xi="${i}"><span class="label">Copy ID</span></button></div>
+      </header>
+      <div class="xc-b">${xmSide(s.platform || 'Seed', s, i, 'seed')}
+        ${s.cmp ? xmSide(s.cmp.platform || 'Compared product', s.cmp, i, 'cmp') : `<div class="xs xs-none"><div class="xs-tag">Compared product</div><p>${s.cmp === undefined ? 'This scan was restored from before compared products were saved. Clear and scan again to see it.' : 'No compared product found for this seed.'}</p></div>`}</div>
+    </article>`;
+  }
+  function openExpand() {
+    if (!seeds.length || !xm.hidden && xm.classList.contains('in')) return;
+    let n = 0, dn = 0;
+    xmBody.innerHTML = seeds.map((s, i) => {
+      if (s.isDup) return '';
+      n++;
+      const d = [];
+      for (let j = i + 1; j < seeds.length && seeds[j].isDup; j++) d.push(j);   // duplicates follow their first item
+      dn += d.length;
+      return `<div class="xg">${xmCard(s, i, n)}${d.length ? `<button type="button" class="xg-t" data-xg aria-expanded="false"><span class="label">${plural(d.length, 'duplicate')}</span><span class="dd" aria-hidden="true"></span></button><div class="xg-d" hidden>${d.map(j => xmCard(seeds[j], j, n)).join('')}</div>` : ''}</div>`;
+    }).join('');
+    $('xmCount').textContent = plural(n, 'seed') + (dn ? ' \u00b7 ' + plural(dn, 'duplicate') : '');
+    clearTimeout(xmT); xm.hidden = false; void xm.offsetWidth; xm.classList.add('in');
+    document.body.style.overflow = 'hidden'; xmBody.scrollTop = 0; $('xmClose').focus();
+  }
+  function closeExpand() {
+    if (xm.hidden || !xm.classList.contains('in')) return;
+    xm.classList.remove('in'); document.body.style.overflow = '';
+    xmT = setTimeout(() => { xm.hidden = true; xmBody.innerHTML = ''; }, 240);
+    expandBtn.focus({ preventScroll: true });
+  }
+  expandBtn.addEventListener('click', openExpand);
+  $('xmClose').addEventListener('click', closeExpand);
+  $('xmProps').addEventListener('change', e => xm.classList.toggle('no-props', !e.target.checked));
+  xm.addEventListener('click', e => { if (e.target === xm) closeExpand(); });
+  xmBody.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.xg != null) {
+      const o = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(o)); b.nextElementSibling.hidden = !o;
+      return;
+    }
+    if (b.dataset.at != null) { const s = seeds[b.dataset.i]; openViewer(b.dataset.side === 'cmp' ? s.cmp : s, b, +b.dataset.at); return; }
+    if (b.dataset.xt != null) { copyText(seeds[b.dataset.xt].productTitle, b); return; }
+    if (b.dataset.xi != null) { copyText(String(seeds[b.dataset.xi].dataId), b); return; }
+    if (b.dataset.xl != null) {
+      const i = +b.dataset.xl, card = b.closest('.xc'), s = seeds[i];
+      openLab(s, card.dataset.n, s.productTitle, () => {
+        applyCard(i);   // keeps the list behind in sync (and saves)
+        card.className = card.className.replace(/\blab-\S+/g, '').trim() + (s.lab ? ' lab-' + s.lab[0] : '');
+        card.querySelector('.lab-badges').innerHTML = seedBadges(s);
+      });
+    }
+  });
+  xmBody.addEventListener('error', e => {   // broken image: show a note instead of an empty box
+    if (!(e.target instanceof HTMLImageElement)) return;
+    const b = e.target.closest('button'); if (b) b.classList.add('broken'); e.target.remove();
+  }, true);
+  document.addEventListener('keydown', e => {
+    if (xm.hidden || !lb.hidden || labDlg.open) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeExpand(); }
+    else if (e.key === 'Tab') {   // keep focus inside the modal
+      const f = [...xm.querySelectorAll('button:not(:disabled), input:not(:disabled), a[href]')].filter(el => el.getClientRects().length || el.matches('.xm-sw input')), first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
@@ -2212,7 +2388,7 @@
     startBtn.hidden=ring||done; startBtn.disabled=idle&&total<=0;
     stopBtn.hidden=!ring; resetBtn.hidden=ring; resetBtn.disabled=idle;
     F.forEach(i=>i.disabled=!idle); presets.forEach(b=>b.disabled=!idle);
-    renderTitle();
+    renderTitle();pipSync();
   }
   function tick(){
     if(state==='running'){remaining=endAt-Date.now();if(remaining<=0){cycle();return;}}
@@ -2221,7 +2397,7 @@
   }
   function cycle(){
     // Timer always restarts: ring once, then begin the next countdown right away
-    ringOnce();live.textContent='Time\u2019s up! Restarting.';
+    ringOnce();flashUntil=Date.now()+5000;pipSync();live.textContent='Time\u2019s up! Restarting.';
     endAt+=total;if(endAt<=Date.now())endAt=Date.now()+total;
     remaining=endAt-Date.now();render();
   }
@@ -2254,6 +2430,75 @@
   vol.addEventListener('input',()=>{volOut.textContent=vol.value+'%';if(master)master.gain.value=gain();});
   vol.addEventListener('change',save);
   window.addEventListener('viewchange',()=>{base=document.title;renderTitle();});
+
+  // ----- picture-in-picture: a floating countdown, handy when the alarm can't be heard -----
+  const pipBtn=$('tPip'); let pw=null, vid=null, cv=null, flashUntil=0;
+  const hasDoc='documentPictureInPicture' in window, hasVid=!!(document.pictureInPictureEnabled&&HTMLCanvasElement.prototype.captureStream);
+  if(!hasDoc&&!hasVid){pipBtn.disabled=true;pipBtn.title='Picture-in-picture isn\u2019t supported in this browser';}
+  const pipUi=()=>{const on=!!(pw||vid);pipBtn.setAttribute('aria-pressed',String(on));$('tPipL').textContent=on?'Close pop-out':'Pop out';};
+  function pipSync(){
+    if(!pw&&!vid)return;
+    try{
+      const s=getComputedStyle(face), ring=state==='ringing', up=Date.now()<flashUntil, flash=(ring||up)&&Math.floor(Date.now()/350)%2;   // flashes when time is up
+      const bg=flash?s.color:s.backgroundColor, fg=flash?s.backgroundColor:s.color, ln=s.borderTopColor;
+      const txt=digits.textContent, lab=up?'Time\u2019s up!':label.textContent, pct=total?(state==='idle'?100:Math.max(0,remaining/total*100)):0;
+      if(pw){
+        const d=pw.document, g=id=>d.getElementById(id), r=d.documentElement.style;
+        r.setProperty('--bg',bg);r.setProperty('--fg',fg);r.setProperty('--ln',ln);
+        g('pl').textContent=lab;g('pd').textContent=txt;g('pb').style.width=pct+'%';
+        g('pgo').textContent=$('tStartLbl').textContent;g('pgo').hidden=ring||state==='done';g('pgo').disabled=startBtn.disabled;
+        g('pst').hidden=!ring;g('prs').hidden=ring;g('prs').disabled=state==='idle';
+      }
+      if(vid&&cv)drawCv(bg,fg,ln,lab,txt,pct);
+    }catch(e){}
+  }
+  function drawCv(bg,fg,ln,lab,txt,pct){
+    const c=cv.getContext('2d'),W=cv.width,H=cv.height,f=getComputedStyle(document.body).fontFamily;
+    c.fillStyle=bg;c.fillRect(0,0,W,H);c.strokeStyle=ln;c.lineWidth=12;c.strokeRect(6,6,W-12,H-12);
+    c.fillStyle=fg;c.textAlign='center';c.textBaseline='middle';c.font='900 28px '+f;c.fillText(lab.toUpperCase(),W/2,52);
+    let fs=170;c.font='900 '+fs+'px '+f;while(c.measureText(txt).width>W-70&&fs>40){fs-=6;c.font='900 '+fs+'px '+f;}
+    c.fillText(txt,W/2,H/2+8);
+    c.strokeStyle=fg;c.lineWidth=4;c.strokeRect(32,H-54,W-64,22);c.fillRect(32,H-54,(W-64)*pct/100,22);
+  }
+  function buildPip(w){   // the floating window: big digits, a progress bar and its own buttons
+    const d=w.document, f=getComputedStyle(document.body).fontFamily, st=d.createElement('style');
+    d.title='Timer';
+    st.textContent=`:root{--bg:#fff;--fg:#000;--ln:#000}*{box-sizing:border-box}html{background:var(--bg)}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;gap:8px;padding:12px;background:var(--bg);color:var(--fg);font-family:${f};border:6px solid var(--ln)}#pl{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}#pd{flex:1;display:flex;align-items:center;justify-content:center;font-size:min(27vw,42vh);font-weight:900;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}.bar{height:12px;border:3px solid var(--ln)}.bar i{display:block;height:100%;background:var(--fg);transition:width .25s linear}.a{display:flex;gap:8px}button{flex:1;padding:8px;border:3px solid var(--ln);background:var(--fg);color:var(--bg);font:inherit;font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}button:disabled{opacity:.4;cursor:default}[hidden]{display:none!important}`;
+    d.head.appendChild(st);
+    d.body.innerHTML='<div id="pl"></div><div id="pd" role="timer"></div><div class="bar"><i id="pb"></i></div><div class="a"><button id="pgo"></button><button id="pst">Stop alarm</button><button id="prs">Reset</button></div>';
+    d.getElementById('pgo').onclick=()=>startBtn.click();
+    d.getElementById('pst').onclick=()=>stopBtn.click();
+    d.getElementById('prs').onclick=()=>resetBtn.click();
+  }
+  function cleanVid(){if(vid){try{vid.srcObject&&vid.srcObject.getTracks().forEach(t=>t.stop());}catch(e){}vid.remove();}vid=cv=null;pipUi();}
+  async function openPip(){
+    if(hasDoc){
+      try{
+        const w=await window.documentPictureInPicture.requestWindow({width:380,height:240});
+        pw=w;buildPip(w);w.addEventListener('pagehide',()=>{if(pw===w){pw=null;pipUi();}});
+        pipUi();pipSync();return;
+      }catch(e){pw=null;}
+    }
+    if(!hasVid)return;
+    try{   // fallback: the countdown drawn on a canvas and shown as a picture-in-picture video
+      cv=document.createElement('canvas');cv.width=640;cv.height=360;
+      vid=document.createElement('video');vid.muted=true;vid.playsInline=true;
+      vid.style.cssText='position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none';
+      document.body.appendChild(vid);pipSync();
+      vid.srcObject=cv.captureStream(8);vid.addEventListener('leavepictureinpicture',cleanVid);
+      await vid.play();await vid.requestPictureInPicture();
+      try{const ms=navigator.mediaSession,keep=()=>{if(vid&&vid.paused)vid.play().catch(()=>{});};
+        ms.setActionHandler('play',()=>{if(state==='paused'||state==='idle')start();keep();});
+        ms.setActionHandler('pause',()=>{if(state==='running')pause();keep();});}catch(e){}
+      pipUi();
+    }catch(e){cleanVid();}
+  }
+  function closePip(){
+    if(pw){const w=pw;pw=null;try{w.close();}catch(e){}}
+    if(vid){try{if(document.pictureInPictureElement===vid)document.exitPictureInPicture();}catch(e){}cleanVid();}
+    pipUi();
+  }
+  pipBtn.addEventListener('click',()=>pw||vid?closePip():openPip());
 
   // ----- init -----
   let saved={};try{saved=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){}
